@@ -13,8 +13,6 @@ A comprehensive backend system for evaluating handwritten school answer sheets u
 - **Multiple Export Formats**: JSON, CSV output options
 
 ## Project Structure
-
-\`\`\`
 /app
   /ocr/
     - image_processor.py      # Image enhancement and preprocessing
